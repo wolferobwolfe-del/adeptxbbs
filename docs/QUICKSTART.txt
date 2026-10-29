@@ -1,0 +1,29 @@
+AdeptXBBS for Windows - Quick Start
+===================================
+
+1. Edit C:\AdeptX\AdeptX.ini (Start menu > AdeptXBBS > Edit AdeptX.ini):
+     [System]   BbsName, SysopName, Location, Nodes
+     [Internet] Domain, SmartHost (+ SmartHostUser/Password/Tls)
+
+2. FidoNet (optional):
+     System\Addresses   - your address(es), e.g. 1:261/20@fidonet
+     Mailer\Links.Ctl   - LINK 1:261/1@fidonet PASSWORD host:24554 poll pktpw=PASSWORD
+     Area.Control       - ECHO TAG areanumber 1:261/1@fidonet
+     Put NODELIST.### / NODEDIFF.### in Mailer\NodeList and run "Compile Nodelist".
+
+3. Start the BBS:
+     - as a service:  net start AdeptXBBS   (if you chose the service task), or
+     - in a window:   Start menu > AdeptXBBS > AdeptX Console
+
+4. Telnet to your BBS (SyncTERM, NetRunner, mTelnet, PuTTY...):
+     telnet localhost
+   The FIRST user to sign up becomes the sysop (security 100).
+   Or create the sysop from a command prompt:
+     cd C:\AdeptX
+     AdeptX USER ADD "Your Name" yourpassword 100
+
+Coming from OS/2 AdeptXBBS?  Copy your System\, Menus\, Text\, Events\,
+Message_Bases\, Help\, Area.Control, GateKpr.Ctl and Users files over the
+defaults (AdeptX reads the original formats). See Docs\CONFIG.txt.
+
+Logs are in C:\AdeptX\LogFiles.  Full documentation: Docs\README.txt

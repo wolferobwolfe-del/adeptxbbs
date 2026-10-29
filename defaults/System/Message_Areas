@@ -1,0 +1,52 @@
+AREABEGIN
+  NAME     Main
+  NUMBER   1
+  DESC     General discussion
+  WSEC1    10
+  WSEC2    10
+  SSEC1    100
+  SSEC2    100
+  FLAGS    264
+AREAEND
+AREABEGIN
+  NAME     Private Mail
+  NUMBER   2
+  DESC     Private mail between users
+  SSEC1    100
+  SSEC2    100
+  FLAGS    260
+AREAEND
+AREABEGIN
+  NAME     Internet Email
+  NUMBER   3
+  DESC     Internet e-mail (SMTP/POP3)
+  WSEC1    20
+  WSEC2    20
+  SSEC1    100
+  SSEC2    100
+  FLAGS    65541
+AREAEND
+AREABEGIN
+  NAME     Netmail
+  NUMBER   99
+  DESC     FidoNet netmail
+  RSEC1    20
+  RSEC2    20
+  WSEC1    30
+  WSEC2    30
+  SSEC1    100
+  SSEC2    100
+  FLAGS    300
+AREAEND
+AREABEGIN
+  NAME     BadMail
+  NUMBER   98
+  DESC     Echomail that could not be tossed (sysop only)
+  RSEC1    100
+  RSEC2    100
+  WSEC1    100
+  WSEC2    100
+  SSEC1    100
+  SSEC2    100
+  FLAGS    8
+AREAEND

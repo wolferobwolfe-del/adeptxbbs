@@ -1,0 +1,60 @@
+AdeptXBBS for Windows - Release Notes
+=====================================
+
+v1.20 Alpha-1  (2026-10-29)
+---------------------------
+First release. Built as separate 32-bit (x86) and 64-bit (x64) Windows
+programs for the .NET Framework 4.8 (built into Windows 10 1903+ and 11).
+
+How it was verified (in the build environment, under Mono on Linux)
+  * binkp against binkd 1.1a, both originating and answering: CRAM-MD5,
+    plain-password fallback, wrong-password rejection, CRYPT, GZ compression
+    in both directions, NR, ND/NDA, multi-batch; files compared byte-for-byte.
+  * Full FidoNet round trip with binkd as the uplink: BBS post -> scan ->
+    ZIP bundle -> binkp -> uplink (packets decoded and checked: AREA, MSGID,
+    tear/origin, SEEN-BY, PATH, INTL, Via, packet password); uplink echomail
+    and netmail -> binkp -> toss -> read on the BBS / personal mail scan.
+  * Nodelist compiler: NODEDIFF application reproduces the expected list
+    exactly, FTS-5000 CRC verified, IBN/INA/IPV6/binkp.net host derivation.
+  * Telnet BBS sessions scripted end to end: new user signup, login,
+    menus, who's online, posting, reading, internet email, logoff.
+  * YMODEM upload and download over both the raw socket port and telnet
+    (including data full of 0xFF bytes), compared byte-for-byte with lrzsz.
+  * Email: outbound through a test smarthost, inbound SMTP delivery to a
+    BBS user, 550 for unknown users, relay refusal, authenticated
+    submission, POP3 retrieval.
+  * AreaFix (%QUERY, %LIST, +TAG, -TAG with Area.Control rewrite and a
+    netmail reply) and binkp file requests answered from PASSWORD.OK (magic
+    names and wildcards) in a second binkp/1.1 batch.
+  * Compatibility: the OS/2 AdeptXBBS 1.11y control files (Message_Areas,
+    File_Areas, Groups, Events, GateKpr.Ctl, Area.Control, all 13 original
+    1.07-format menus and the 1000-entry Language.Text) load correctly, and
+    the BBS runs on the original menus, screens and prompts.
+
+NOT yet verified - please test before relying on it
+  * Running on real Windows (the build machine is Linux; the executables are
+    genuine x86/x64 Windows programs but were exercised under Mono).
+    Windows-only paths: service install/run, socket-handle doors (type 801,
+    DOOR32), cmd.exe events, firewall rule, and the two Inno Setup installers
+    themselves (they compile cleanly; the build host's Wine cannot execute any
+    Inno Setup 6.3 installer, so they have not been run).
+  * IPv6 end to end: the build sandbox has no IPv6, so only the IPv4 paths
+    and the IPv6 address parsing were exercised. Listeners are dual-stack.
+  * Binary compatibility with a real OS/2 Users file and existing message
+    bases: the record layouts follow Bbs.H with VisualAge C++ alignment
+    (USER, XMSG, File.Data), but no live OS/2 data files were available.
+    The .LMR (lastread) layout and the password CRC variant are inferred;
+    if old passwords fail, reset them with AdeptX USER PASSWORD.
+  * CRAM-SHA1, STARTTLS/implicit TLS on the server side, direct-to-MX
+    delivery.
+
+Not included in this release
+  * Offline mail packets (QWK / Bluewave / Fido packet export, menu types
+    31-36, 640, 703) - shows "not available yet".
+  * NNTP (Usenet) client, FTP server, IRC, fax, dial-up modems/EMSI.
+  * A full-screen message editor (the line editor is used for everyone).
+  * Built-in ZMODEM (use [Protocols] with an external ZMODEM program).
+  * Library areas, the Adept REXX function API, PM-style GUI setup and
+    editors (everything is configured through text files).
+  * Reading messages that OS/2 Adept stored LZSS-compressed.
+  * Bundles in ARC/ARJ/LZH/RAR format (ZIP bundles only).

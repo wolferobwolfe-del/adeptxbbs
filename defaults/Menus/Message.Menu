@@ -1,0 +1,141 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FBMessages {FE{M0 {FF({T0 min left){FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     Message Menu
+    MENUFLAGS        0
+    BEGINMENUITEM
+        KEY              R
+        MENUCOMMAND      20
+        DISPLAYSTRING      {FF[{FBR{FF]{FCead messages
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              N
+        MENUCOMMAND      15
+        DISPLAYSTRING      {FF[{FBN{FF]{FCew messages in this area
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Q
+        MENUCOMMAND      16
+        DISPLAYSTRING      {FF[{FBQ{FF]{FCuick scan
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              S
+        MENUCOMMAND      17
+        DISPLAYSTRING      {FF[{FBS{FF]{FCcan headers
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              F
+        MENUCOMMAND      28
+        DISPLAYSTRING      {FF[{FBF{FF]{FCind text
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              E
+        MENUCOMMAND      200
+        DISPLAYSTRING      {FF[{FBE{FF]{FCnter a message
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              P
+        MENUCOMMAND      201
+        DISPLAYSTRING      {FF[{FBP{FF]{FCrivate message to the sysop
+        DISPLAYCOLOR     11
+        DATAOPTION       Sysop;Comment from {U0;2;1
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              A
+        MENUCOMMAND      60
+        DISPLAYSTRING      {FF[{FBA{FF]{FCrea change
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              >
+        MENUCOMMAND      64
+        DISPLAYSTRING      {FF[{FB>{FF]{FC/{FF[{FB<{FF]{FC Next / previous area
+        DISPLAYCOLOR     11
+        DATAOPTION       1
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              <
+        MENUCOMMAND      64
+        DISPLAYCOLOR     11
+        DATAOPTION       -1
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              G
+        MENUCOMMAND      25
+        DISPLAYSTRING      {FF[{FBG{FF]{FClobal new scan
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              T
+        MENUCOMMAND      50
+        DISPLAYSTRING      {FF[{FBT{FF]{FCag areas for global scans
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              I
+        MENUCOMMAND      119
+        DISPLAYSTRING      {FF[{FBI{FF]{FCnteresting (tagged) new messages
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              L
+        MENUCOMMAND      704
+        DISPLAYSTRING      {FF[{FBL{FF]{FCast-read pointer
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              *
+        MENUCOMMAND      62
+        DISPLAYSTRING      {FF[{FB*{FF]{FC Go to Netmail
+        DISPLAYCOLOR     11
+        DATAOPTION       Netmail
+        MINSEC1          30
+        MINSEC2          30
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Z
+        MENUCOMMAND      2
+        DISPLAYSTRING      {FF[{FBZ{FF]{FC Return to the main menu
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              -
+        MENUCOMMAND      2
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+ENDMENU

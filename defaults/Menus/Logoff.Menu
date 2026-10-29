@@ -1,0 +1,24 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FFReally log off? {FF[{FBY{FF/{FBN{FF]{FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     Logging off
+    MENUFLAGS        0
+    BEGINMENUITEM
+        KEY              Y
+        MENUCOMMAND      1000
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              C
+        MENUCOMMAND      999
+        DISPLAYSTRING      {FF[{FBC{FF]{FComment to the sysop, then log off
+        DISPLAYCOLOR     11
+        DATAOPTION       2
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              N
+        MENUCOMMAND      2
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+ENDMENU

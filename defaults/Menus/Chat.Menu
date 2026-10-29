@@ -1,0 +1,69 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FBTeleconference {FF({T0 min left){FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     Teleconference
+    MENUFLAGS        0
+    BEGINMENUITEM
+        KEY              J
+        MENUCOMMAND      400
+        DISPLAYSTRING      {FF[{FBJ{FF]{FCoin the main channel
+        DISPLAYCOLOR     11
+        DATAOPTION       Main
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              C
+        MENUCOMMAND      300
+        DISPLAYSTRING      {FF[{FBC{FF]{FChoose a channel name
+        DISPLAYCOLOR     11
+        DATAOPTION       Channel name:
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              O
+        MENUCOMMAND      400
+        DISPLAYSTRING      {FF[{FBO{FF]{FCpen that channel
+        DISPLAYCOLOR     11
+        DATAOPTION       {I0
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              L
+        MENUCOMMAND      52
+        DISPLAYSTRING      {FF[{FBL{FF]{FCist active channels
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              U
+        MENUCOMMAND      53
+        DISPLAYSTRING      {FF[{FBU{FF]{FCsers in channels
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              W
+        MENUCOMMAND      42
+        DISPLAYSTRING      {FF[{FBW{FF]{FCho's online
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Q
+        MENUCOMMAND      2
+        DISPLAYSTRING      {FF[{FBQ{FF]{FCuit to main menu
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              -
+        MENUCOMMAND      2
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+ENDMENU

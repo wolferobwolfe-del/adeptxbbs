@@ -1,0 +1,16 @@
+AREABEGIN
+  NAME     Uploads
+  NUMBER   1
+  DESC     New uploads
+  DLPATH   Files\Uploads
+  ULPATH   Files\Uploads
+  FLAGS    0
+AREAEND
+AREABEGIN
+  NAME     BBS Software
+  NUMBER   2
+  DESC     BBS software and utilities
+  DLPATH   Files\BBS
+  ULPATH   Files\Uploads
+  FLAGS    2
+AREAEND

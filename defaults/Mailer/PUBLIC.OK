@@ -1,0 +1,5 @@
+; File request list for non-secure / listed systems.
+;   @MAGIC <path>     magic name
+;   <dir>\*.*         directory searchable by file name
+@FILES Files\FILES.TXT
+Files\BBS\*.*

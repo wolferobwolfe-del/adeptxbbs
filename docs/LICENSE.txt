@@ -1,0 +1,21 @@
+AdeptXBBS for Windows
+(C)opyright 2026 by Robert Wolfe & Lone Wolfe Software. All Rights Reserved.
+
+Program Written by Robert Wolfe <rwolfe@twc.com>
+Support BBS - <http://brinkbbs.org>
+
+AdeptXBBS for Windows is a clean-room reimplementation for Microsoft Windows
+of AdeptXBBS, the 32-bit OS/2 bulletin board system by AdeptSoft (based on
+XBBS, portions (c) 1991-1994 M. Kimes). It contains no AdeptSoft or XBBS
+program code; it reads and writes the AdeptXBBS data and control file formats
+as documented in the AdeptXBBS 1.09/1.11 documentation and Bbs.H.
+"AdeptXBBS" and "XBBS" are the names of the original products and remain the
+property of their respective owners.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+This is ALPHA software. Back up your BBS data before using it on a live system.

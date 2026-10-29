@@ -1,0 +1,115 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FBFiles {FE{A0 {FF({T0 min left){FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     File Menu
+    MENUFLAGS        0
+    BEGINMENUITEM
+        KEY              L
+        MENUCOMMAND      77
+        DISPLAYSTRING      {FF[{FBL{FF]{FCist files (newest first)
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Z
+        MENUCOMMAND      78
+        DISPLAYSTRING      {FF[{FBA{FF]{FC-Z listing
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              N
+        MENUCOMMAND      74
+        DISPLAYSTRING      {FF[{FBN{FF]{FCew files (all areas)
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              S
+        MENUCOMMAND      76
+        DISPLAYSTRING      {FF[{FBS{FF]{FCearch all areas
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              D
+        MENUCOMMAND      85
+        DISPLAYSTRING      {FF[{FBD{FF]{FCownload
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              U
+        MENUCOMMAND      90
+        DISPLAYSTRING      {FF[{FBU{FF]{FCpload
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              B
+        MENUCOMMAND      656
+        DISPLAYSTRING      {FF[{FBB{FF]{FCatch (tagged files)
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              V
+        MENUCOMMAND      84
+        DISPLAYSTRING      {FF[{FBV{FF]{FCiew archive
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              A
+        MENUCOMMAND      61
+        DISPLAYSTRING      {FF[{FBA{FF]{FCrea change
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              >
+        MENUCOMMAND      65
+        DISPLAYSTRING      {FF[{FB>{FF]{FC/{FF[{FB<{FF]{FC Next / previous area
+        DISPLAYCOLOR     11
+        DATAOPTION       1
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              <
+        MENUCOMMAND      65
+        DISPLAYCOLOR     11
+        DATAOPTION       -1
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              P
+        MENUCOMMAND      146
+        DISPLAYSTRING      {FF[{FBP{FF]{FCrotocol
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Q
+        MENUCOMMAND      2
+        DISPLAYSTRING      {FF[{FBQ{FF]{FCuit to main menu
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              -
+        MENUCOMMAND      2
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+ENDMENU

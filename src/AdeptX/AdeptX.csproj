@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>AdeptX</AssemblyName>
+    <RootNamespace>AdeptX.Server</RootNamespace>
+    <ApplicationIcon Condition="Exists('..\..\installer\adeptx.ico')">..\..\installer\adeptx.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\defaults\**\*" LogicalName="defaults/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AdeptX.Core\AdeptX.Core.csproj" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Configuration.Install" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,11 @@
+~Download
+Tag files with D, choose a protocol (YModem is recommended), then start
+the download in your terminal program.
+~Upload
+Press U, choose a protocol and send the file. ZIP files with a FILE_ID.DIZ
+get their description automatically.
+~Messages
+R reads, E enters a message, A changes area, G scans every area for new mail.
+~E-mail
+In the e-mail area, address messages to name@domain to send internet mail.
+Your own address is First.Last@{the BBS domain}.

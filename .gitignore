@@ -1,0 +1,5 @@
+bin/
+obj/
+dist/win-*/
+*.user
+.vs/

@@ -1,0 +1,27 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FBDoors {FF({T0 min left){FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     Doors
+    MENUFLAGS        0
+    BEGINMENUITEM
+        KEY              1
+        MENUCOMMAND      800
+        DISPLAYSTRING      {FF[{FB1{FF]{FC Sample door (edit Menus\Doors.Menu)
+        DISPLAYCOLOR     11
+        DATAOPTION       echo Doors are set up in Menus\Doors.Menu (types 800/801, see README).
+        MINSEC1          30
+        MINSEC2          30
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Q
+        MENUCOMMAND      2
+        DISPLAYSTRING      {FF[{FBQ{FF]{FCuit to main menu
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              -
+        MENUCOMMAND      2
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+ENDMENU

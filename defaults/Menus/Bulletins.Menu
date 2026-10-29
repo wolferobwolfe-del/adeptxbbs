@@ -1,0 +1,32 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FBBulletins {FF({T0 min left){FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     Bulletins
+    MENUFLAGS        0
+    BEGINMENUITEM
+        KEY              1
+        MENUCOMMAND      51
+        DISPLAYSTRING      {FF[{FB1{FF]{FC System information
+        DISPLAYCOLOR     11
+        DATAOPTION       BbsInfo;23
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              2
+        MENUCOMMAND      51
+        DISPLAYSTRING      {FF[{FB2{FF]{FC Rules
+        DISPLAYCOLOR     11
+        DATAOPTION       Rules;23
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Q
+        MENUCOMMAND      2
+        DISPLAYSTRING      {FF[{FBQ{FF]{FCuit to main menu
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              -
+        MENUCOMMAND      2
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+ENDMENU

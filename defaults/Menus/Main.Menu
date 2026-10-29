@@ -1,0 +1,126 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FBMain Menu {FF({T0 min left){FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     Main Menu
+    MENUFLAGS        1
+    BEGINMENUITEM
+        KEY              M
+        MENUCOMMAND      1
+        DISPLAYSTRING      {FF[{FBM{FF]{FCessages
+        DISPLAYCOLOR     11
+        DATAOPTION       Message
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              F
+        MENUCOMMAND      1
+        DISPLAYSTRING      {FF[{FBF{FF]{FCiles
+        DISPLAYCOLOR     11
+        DATAOPTION       Files
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              E
+        MENUCOMMAND      1
+        DISPLAYSTRING      {FF[{FBE{FF]{FC-mail (Internet)
+        DISPLAYCOLOR     11
+        DATAOPTION       Email
+        MINSEC1          20
+        MINSEC2          20
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              D
+        MENUCOMMAND      1
+        DISPLAYSTRING      {FF[{FBD{FF]{FCoors
+        DISPLAYCOLOR     11
+        DATAOPTION       Doors
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              C
+        MENUCOMMAND      1
+        DISPLAYSTRING      {FF[{FBC{FF]{FChat / Teleconference
+        DISPLAYCOLOR     11
+        DATAOPTION       Chat
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              B
+        MENUCOMMAND      1
+        DISPLAYSTRING      {FF[{FBB{FF]{FCulletins
+        DISPLAYCOLOR     11
+        DATAOPTION       Bulletins
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              S
+        MENUCOMMAND      1
+        DISPLAYSTRING      {FF[{FBS{FF]{FCetup (your account)
+        DISPLAYCOLOR     11
+        DATAOPTION       Setup
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              W
+        MENUCOMMAND      42
+        DISPLAYSTRING      {FF[{FBW{FF]{FCho's online
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              U
+        MENUCOMMAND      43
+        DISPLAYSTRING      {FF[{FBU{FF]{FCser list
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Y
+        MENUCOMMAND      48
+        DISPLAYSTRING      {FF[{FBY{FF]{FCell for the sysop
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              N
+        MENUCOMMAND      25
+        DISPLAYSTRING      {FF[{FBN{FF]{FCew message scan (all areas)
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              P
+        MENUCOMMAND      900
+        DISPLAYSTRING      {FF[{FBP{FF]{FCersonal mail check
+        DISPLAYCOLOR     11
+        MINSEC1          10
+        MINSEC2          10
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              X
+        MENUCOMMAND      1
+        DISPLAYSTRING      {FF[{FBX{FF]{FC Sysop menu
+        DISPLAYCOLOR     11
+        DATAOPTION       Sysop
+        MINSEC1          100
+        MINSEC2          100
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              G
+        MENUCOMMAND      1
+        DISPLAYSTRING      {FF[{FBG{FF]{FCoodbye
+        DISPLAYCOLOR     11
+        DATAOPTION       Logoff
+    ENDMENUITEM
+ENDMENU

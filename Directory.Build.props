@@ -1,0 +1,20 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <FrameworkPathOverride Condition="'$(OS)' != 'Windows_NT'">/usr/lib/mono/4.8-api</FrameworkPathOverride>
+    <EnableFrameworkPathOverride Condition="'$(OS)' != 'Windows_NT'">true</EnableFrameworkPathOverride>
+    <AutomaticallyUseReferenceAssemblyPackages Condition="'$(OS)' != 'Windows_NT'">false</AutomaticallyUseReferenceAssemblyPackages>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Version>1.20.0</Version>
+    <FileVersion>1.20.0.1</FileVersion>
+    <Company>Lone Wolfe Software</Company>
+    <Product>AdeptXBBS for Windows</Product>
+    <Copyright>(C)opyright 2026 by Robert Wolfe &amp; Lone Wolfe Software. All Rights Reserved.</Copyright>
+    <Deterministic>false</Deterministic>
+    <DebugType>none</DebugType>
+    <NoWarn>CS1591;CS0168;CS0219</NoWarn>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,28 @@
+; AdeptXBBS events.  Times are HH:MM (24h).  DAYOFWK 1024 = every day.
+; COMMAND may be an external program (run with cmd.exe /c) or an internal command:
+;   @POLLALL @POLL <addr> @TOSS @SCAN @MAIL @NODELIST @SENDMAIL @PACK [area|ALL] [keep] [days] @RELOAD @SHUTDOWN
+; FLAGS 1024 = wait for command to finish, 32768 = shut down AdeptX (service restarts it)
+EVENTBEGIN
+  NAME     Nightly maintenance
+  START    03:00
+  END      03:05
+  DAYOFWK  1024
+  FLAGS    1024
+  COMMAND  @PACK ALL 2000 0
+EVENTEND
+EVENTBEGIN
+  NAME     Compile nodelist
+  START    03:10
+  END      03:15
+  DAYOFWK  1024
+  FLAGS    1024
+  COMMAND  @NODELIST
+EVENTEND
+EVENTBEGIN
+  NAME     Poll uplinks
+  START    06:00
+  END      06:05
+  DAYOFWK  1024
+  FLAGS    1024
+  COMMAND  @POLLALL
+EVENTEND

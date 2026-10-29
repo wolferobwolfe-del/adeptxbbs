@@ -1,0 +1,36 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FBInternet E-mail {FF({T0 min left){FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     E-mail Menu
+    MENUFLAGS        0
+    BEGINMENUITEM
+        KEY              R
+        MENUCOMMAND      20
+        DISPLAYSTRING      {FF[{FBR{FF]{FCead your e-mail
+        DISPLAYCOLOR     11
+        DATAOPTION       Internet Email
+        MINSEC1          20
+        MINSEC2          20
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              W
+        MENUCOMMAND      200
+        DISPLAYSTRING      {FF[{FBW{FF]{FCrite e-mail (to name@domain)
+        DISPLAYCOLOR     11
+        DATAOPTION       ;;3;1
+        MINSEC1          20
+        MINSEC2          20
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Q
+        MENUCOMMAND      2
+        DISPLAYSTRING      {FF[{FBQ{FF]{FCuit to main menu
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              -
+        MENUCOMMAND      2
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+ENDMENU

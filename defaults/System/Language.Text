@@ -1,0 +1,75 @@
+; ===================================================================
+;  Language.Text - AdeptXBBS for Windows prompts
+;  Format is identical to OS/2 AdeptXBBS:  #nnn starts an entry, each line may
+;  begin with [Str][Cvt][Mta][Ans][Asc][Clr][Log]... codes, {xx are meta variables.
+;  Numbers 1-1399 are AdeptXBBS's own prompt numbers: paste the entries from your
+;  OS/2 System\Language.Text here to keep your customised prompts.
+;  Numbers 1400+ are prompts added by AdeptXBBS for Windows.
+;  A trailing ; keeps trailing spaces.
+; ===================================================================
+#1400
+[Cvt][Mta]\r\nCan't find that name. Are you a new user? [y/N] ;
+#1401
+[Cvt][Mta]\r\n{FFPassword{FG: ;
+#1402
+[Cvt][Mta]\r\nIncorrect password.\r\n;
+#1403
+[Cvt][Mta]\r\nYour real name (first and last): ;
+#1404
+[Cvt][Mta]\r\nHandle/alias (Enter for none): ;
+#1405
+[Cvt][Mta]\r\nChoose a password (4+ characters): ;
+#1406
+[Cvt][Mta]Enter it again to verify: ;
+#1407
+[Cvt][Mta]\r\nVoice phone number: ;
+#1408
+[Cvt][Mta]Street address: ;
+#1409
+[Cvt][Mta]City: ;
+#1410
+[Cvt][Mta]State/Province: ;
+#1411
+[Cvt][Mta]ZIP/Postal code: ;
+#1412
+[Cvt][Mta]Country: ;
+#1414
+[Cvt][Mta]\r\nDo you want ANSI color? [Y/n] ;
+#1415
+[Cvt][Mta]\r\nYear you were born (4 digits): ;
+#1417
+[Cvt][Mta]\r\nYou have used all of your time for today.\r\n;
+#1418
+[Cvt][Mta]\r\nScan for new files since your last call? [y/N] ;
+#1419
+[Cvt][Mta]\r\nArea password: ;
+#1420
+[Cvt][Mta]\r\n{FDIdle time limit exceeded - goodbye!{QE\r\n;
+#1421
+[Cvt][Mta]\r\nYou don't have access to that command.\r\n;
+#1422
+[Cvt][Mta]\r\nMenu password: ;
+#1423
+[Cvt][Mta]\r\nOffline mail packets (QWK/Bluewave) are not available in this version yet.\r\n;
+#1424
+[Cvt][Mta]\r\nSearch for: ;
+#1425
+[Cvt][Mta]\r\nAll areas you have access to are available.\r\n;
+#1426
+[Cvt][Mta]\r\nLeave a message for the sysop? [y/N] ;
+#1430
+[Cvt][Mta]\r\nArea number or name (Enter=current): ;
+#1432
+[Cvt][Mta]\r\nSearch to/from/subject/text for: ;
+#1433
+[Cvt][Mta]Destination address (zone:net/node[.point]): ;
+#1435
+[Cvt][Mta]Quote the original message? [Y/n] ;
+#1440
+[Cvt][Mta]\r\nFile area number or name (Enter=current): ;
+#1441
+[Cvt][Mta]\r\nFile(s) to download (wildcards ok): ;
+#1442
+[Cvt][Mta]\r\nReason for chat: ;
+#1450
+[Cvt][Mta]\r\n\x1b[0;1;31mYour time is up. Call again soon!\x1b[0m\r\n;

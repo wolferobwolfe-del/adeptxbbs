@@ -1,0 +1,8 @@
+; GateKeeper-compatible echo area control (read/written by AdeptX's tosser and AreaFix)
+;   ECHO <TAG> <message area number> <link> [link...]       (area 0 = passthru)
+; Create new areas automatically when a link sends an unknown echo:
+MAKENEWAREAS
+; NEWAREACREATE 1:261/1@fidonet
+FILECOLLISION RENAMENEW
+;
+; ECHO  FIDO_SYSOP   10   1:261/1@fidonet

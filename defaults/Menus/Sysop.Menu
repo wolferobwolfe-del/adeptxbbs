@@ -1,0 +1,50 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FBSysop {FF({T0 min left){FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     Sysop Menu
+    MENUFLAGS        0
+    BEGINMENUITEM
+        KEY              W
+        MENUCOMMAND      42
+        DISPLAYSTRING      {FF[{FBW{FF]{FCho's online
+        DISPLAYCOLOR     11
+        MINSEC1          100
+        MINSEC2          100
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              U
+        MENUCOMMAND      43
+        DISPLAYSTRING      {FF[{FBU{FF]{FCser list
+        DISPLAYCOLOR     11
+        MINSEC1          100
+        MINSEC2          100
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              A
+        MENUCOMMAND      61
+        DISPLAYSTRING      {FF[{FBF{FF]{FCile area change
+        DISPLAYCOLOR     11
+        MINSEC1          100
+        MINSEC2          100
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              S
+        MENUCOMMAND      950
+        DISPLAYSTRING      {FF[{FBS{FF]{FChut down after callers leave
+        DISPLAYCOLOR     11
+        MINSEC1          100
+        MINSEC2          100
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Q
+        MENUCOMMAND      2
+        DISPLAYSTRING      {FF[{FBQ{FF]{FCuit to main menu
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              -
+        MENUCOMMAND      2
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+ENDMENU

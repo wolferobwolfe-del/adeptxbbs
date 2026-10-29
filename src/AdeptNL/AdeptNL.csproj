@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>AdeptNL</AssemblyName>
+    <RootNamespace>AdeptX.NodelistTool</RootNamespace>
+    <ApplicationIcon Condition="Exists('..\..\installer\adeptx.ico')">..\..\installer\adeptx.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AdeptX.Core\AdeptX.Core.csproj" />
+  </ItemGroup>
+</Project>

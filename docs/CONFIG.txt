@@ -1,0 +1,129 @@
+AdeptXBBS for Windows - Configuration
+=====================================
+
+Everything is plain text. After editing, restart AdeptX or type RELOAD at
+the AdeptX console (RELOAD re-reads areas, groups and Language.Text).
+
+
+1. AdeptX.ini
+-------------
+This file replaces the settings OS/2 AdeptXBBS kept in its PM setup
+notebook (BBS_Configuration / Line_X_Configuration / internet options).
+Every setting is described in the file itself. The important ones:
+
+[System]   BbsName, SysopName, Location, Nodes, NewUserGroup (a Groups
+           number), AllowNewUsers, Ask* (new-user questions), UseHandles,
+           IdleMinutes, MaxPages, QuoteOdds, Origin (default echomail origin)
+[Paths]    Override any directory (defaults are the AdeptXBBS names).
+           The XMSG, XOUTBOUND and XNODELIST environment variables are
+           honoured like on OS/2.
+[Telnet]   Port (23), SocketPort (6530, raw/binary connections),
+           Bind (* = every interface; or a comma list of IPv4/IPv6
+           addresses), IPv6=yes for dual-stack, MaxPerIp
+[Binkp]    Port (24554), NR/ND/MB/Crypt/Compression, AllowUnknown,
+           AllowPlainPassword, PollMinutes, NodelistLookup, DnsSuffix
+[Nodelist] List1=NODELIST,NODEDIFF,fidonet   (add List2=... for othernets,
+           e.g. List2=AGORANET,AGORADIF,agoranet,46)
+[Internet] Domain, EmailArea, SmtpServer/SmtpPort, Submission/
+           SubmissionPort, Pop3Server/Pop3Port, SmtpsPort/Pop3sPort,
+           TlsCertificate (PFX) + password,
+           SmartHost (host[:port], [IPv6]:port), SmartHostPort,
+           SmartHostTls = none | starttls | ssl, SmartHostUser,
+           SmartHostPassword, SmartHostVerifyCertificate,
+           DirectMX (deliver straight to MX when no smarthost), DnsServer,
+           RetryMinutes, BounceHours, MaxMessageKB, SysopAliases
+[Protocols] External transfer protocols: Key=Name|send cmd|receive cmd with
+           {H0} (socket handle), {FILES}, {DIR}, {LN}
+[Doors]    ShowWindow=no
+[Rexx]     Interpreter= path to a REXX interpreter (Regina/ooRexx) for menu
+           types 10/11 and .Cmd scripts. The OS/2 Adept REXX API functions
+           are not available to scripts.
+[Compat]   StructPacking=natural (VisualAge C++ layout used by OS/2 Adept)
+           or packed.
+
+
+2. AdeptXBBS control files (read in their original format)
+----------------------------------------------------------
+System\Message_Areas   AREABEGIN/AREAEND blocks: NAME NUMBER DESC
+                       RSEC1/RSEC2 (SEC1/SEC2) RFLAGS1/2 WSEC1/2 WFLAGS1/2
+                       SSEC1/2 SFLAGS1/2 AGE MAXAGE FLAGS ADDRESS PASSWORD
+                       FORCETO ORIGIN PATH USENET.
+                       FLAGS bits: 1 no origin, 2 ANSI, 4 force private,
+                       8 force public (4+8 = user's choice), 16 echomail,
+                       32 netmail, 64 macros, 128 anonymous, 256 real name,
+                       1024 force-to, 2048 compression, 4096 groupmail,
+                       8192 usenet, 65536 internet e-mail.
+System\File_Areas      NAME NUMBER DESC DLPATH ULPATH SEC*/WSEC*/SSEC*
+                       PASSWORD AGE COSTPERK FLAGS (2 no uploads, 4 no
+                       downloads, 512 no FILES.BBS, 32768 not searchable...)
+System\Groups          GROUPBEGIN/GROUPEND: NAME NUMBER FLAGS TIMEDAY
+                       TIMECALL MAXBANK MAXULK MAXDLK SEC1 SEC2 FLAGS1 FLAGS2
+                       (+ AdeptX extras: EXPIREDAYS EXPIRETO MAINMENU)
+System\Addresses       FidoNet AKAs, one per line (first = main address)
+System\Language.Text   Prompts. Paste the entries from your OS/2
+                       Language.Text to keep your customised prompts;
+                       AdeptX's own prompts are #1400 and above.
+System\Trashcan, Phonecan, Quotes, Computers   as on OS/2.
+Menus\*.Menu           Both the 1.09 BEGINMENU/BEGINMENUITEM format and the
+                       1.07 comma format. Main.Menu (or MainN.Menu per node,
+                       or the group's MAINMENU) is the first menu;
+                       NewUser.Menu, EditYou.Menu, AtLogin.Menu, ReAsk.Menu,
+                       BadPass.Menu, DumbUser.Menu are run like on OS/2.
+Text\                  Login(N), Welcome(N), Level<sec1>, <groupname>,
+                       NewUser, BeforeNew, GetPassword, BadPassword,
+                       HappyBirthday, NoMoreTime, GoodBye, TooLow, MsgAreas,
+                       FileAreas, Upload, Download, PageSysop, Trashcan, ...
+                       <Area>.Desc and <Area>.Rules go in Message_Bases.
+Events\Events.Text     EVENTBEGIN/EVENTEND: NAME START END DAYOFWK FLAGS
+                       COMMAND ... ; COMMAND may be @POLL addr, @POLLALL,
+                       @TOSS, @SCAN, @MAIL, @NODELIST, @SENDMAIL,
+                       @PACK [area|ALL] [keep] [days], @RELOAD, @SHUTDOWN
+                       or any program (run through cmd.exe /c).
+GateKpr.Ctl            INBOUND (1st = secure, 2nd = insecure), OUTBOUND,
+                       NETAREA, MAXDUPES, ADDRESS, ROUTE mask flavor via,
+                       TONAME "AreaFix", AREAFILE
+Area.Control           ECHO tag area# links...  (area 0 = passthru),
+                       ADDRCONTROL addr pktpassword, NEWAREACREATE,
+                       MAKENEWAREAS, IMPORTALLNETMAIL
+Mailer\PASSWORD.OK, PUBLIC.OK, UNLISTED.OK
+                       File-request lists: "@MAGIC path" and "dir\*.*"
+
+
+3. New AdeptX file: Mailer\Links.Ctl
+-----------------------------------
+  LINK <address> <session password|-> <host[:port]|-> [options]
+    host       name, IPv4, or [IPv6]:port; "-" = from the nodelist
+    options    crash | direct | hold | normal  (flavour for mail to it)
+               poll           call this link on every poll
+               pktpw=XXX      packet password (also from ADDRCONTROL)
+               areafixpw=YYY  AreaFix password
+               nocrypt  nogz  plain (send a plain-text password)
+
+
+4. Moving an OS/2 AdeptXBBS system
+---------------------------------
+  1. Install AdeptXBBS for Windows, run it once, stop it.
+  2. Copy over: System\*, Menus\*, Text\*, Help\*, Events\*, Message_Bases\*,
+     Area.Control, GateKpr.Ctl and the Users file.
+  3. Fix any drive letters in File_Areas, GateKpr.Ctl and message area PATHs.
+  4. Put your settings into AdeptX.ini.
+  5. Check user records with "AdeptX USER LIST". If names look shifted, set
+     [Compat] StructPacking=packed. If old passwords are not accepted, reset
+     them with AdeptX USER PASSWORD "Name" newpassword (see RELEASE-NOTES).
+  6. Messages that OS/2 Adept stored LZSS-compressed (area flag 2048 +
+     XMSG packing) can't be displayed: uncompress them on OS/2 first
+     (XMSG -P ... U) or let them age out.
+
+
+5. Internet email setup
+-----------------------
+  1. Set [Internet] Domain to the domain whose MX points at your BBS (or
+     that your mail provider forwards to it).
+  2. Make sure one message area has FLAGS including 65536 (Internet E-Mail)
+     or set EmailArea=<number>.
+  3. Outbound: set SmartHost (your ISP's or e.g. a mail relay service) with
+     SmartHostUser/SmartHostPassword and SmartHostTls. Without a smarthost,
+     DirectMX=yes delivers to MX servers directly (many ISPs block port 25).
+  4. Users: their address is First.Last@Domain (spaces become dots). They
+     can use the BBS E-mail menu, or any mail program with POP3 (port 110)
+     and SMTP submission (port 587) using their BBS name and password.

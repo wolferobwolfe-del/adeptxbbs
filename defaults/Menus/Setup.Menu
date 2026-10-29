@@ -1,0 +1,58 @@
+; AdeptXBBS for Windows default menu - edit freely (AdeptXBBS 1.09 .Menu format)
+BEGINMENU
+    PROMPT           \r\n{FBYour Account {FF({T0 min left){FG: 
+    PROMPTCOLOR      15
+    MENULOCATION     User Setup
+    MENUFLAGS        0
+    BEGINMENUITEM
+        KEY              E
+        MENUCOMMAND      45
+        DISPLAYSTRING      {FF[{FBE{FF]{FCdit settings
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              I
+        MENUCOMMAND      41
+        DISPLAYSTRING      {FF[{FBI{FF]{FCnformation about you
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              P
+        MENUCOMMAND      137
+        DISPLAYSTRING      {FF[{FBP{FF]{FCassword change
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              H
+        MENUCOMMAND      136
+        DISPLAYSTRING      {FF[{FBH{FF]{FCandle change
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              D
+        MENUCOMMAND      167
+        DISPLAYSTRING      {FF[{FBD{FF]{FCeposit time in the bank
+        DISPLAYCOLOR     11
+        MINSEC1          20
+        MINSEC2          20
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              W
+        MENUCOMMAND      168
+        DISPLAYSTRING      {FF[{FBW{FF]{FCithdraw time from the bank
+        DISPLAYCOLOR     11
+        MINSEC1          20
+        MINSEC2          20
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              Q
+        MENUCOMMAND      2
+        DISPLAYSTRING      {FF[{FBQ{FF]{FCuit to main menu
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+    BEGINMENUITEM
+        KEY              -
+        MENUCOMMAND      2
+        DISPLAYCOLOR     11
+    ENDMENUITEM
+ENDMENU
